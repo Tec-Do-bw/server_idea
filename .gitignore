@@ -1,0 +1,16 @@
+# Logs
+logs/
+*.log
+
+# Supervisor runtime
+supervisord.pid
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.idea/
+.vscode/
+*.swp
